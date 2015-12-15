@@ -2,8 +2,15 @@ Welcome to the WoWSource434_V10 wiki!
 
 Debian based distributions use these commands:
 
-<pre>apt-get install build-essential autoconf libtool gcc g++ make cmake subversion git patch wget links zip unzip openssl libssl-dev mysql-server mysql-client
- libmysqlclient15-dev libmysql++-dev libreadline-gplv2-dev zlib1g-dev libbz2-dev git-core libace-dev libncurses5-dev</pre>
+<pre>apt-get install build-essential autoconf libtool gcc g++ make cmake subversion git p7zip-full patch wget links zip unzip openssl libssl-dev mysql-server mysql-client libmysql++-dev 
+libmysqlclient-dev libreadline6-dev libmysqlclient15-dev libmysql++-dev libreadline-gplv2-dev zlib1g-dev libbz2-dev git-core libace-dev libncurses5-dev</pre>
+
+Optional (if also compiling TC on same machine)
+
+<pre>apt-get install libboost-dev libboost-thread-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-iostreams-dev</pre>
+
+For TC 4.3.4 and 6.x only (Not for WoWSource)
+<pre>apt-get install libzmq-dev</pre>
 
 In RedHat/Fedora based distributions use these commands
 
